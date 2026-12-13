@@ -1,0 +1,6 @@
+{
+  "name": "Student Attendance & Parent Alert System",
+  "description": "Enterprise college attendance management with automated parent SMS notifications, live delivery simulation, and audit controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
